@@ -24,7 +24,10 @@ img {
   display: block;
   border-radius: 8px;
 }
-
+img:hover
+{
+ opacity:0.5;
+}
 /* الهيدر الرئيسي وشريط التنقل */
 header {
   background-color: #123b21;
